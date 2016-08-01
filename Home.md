@@ -10,6 +10,16 @@ Welcome to the markdown wiki!
 
 
 scala> "Hello"
-res0: java.lang.String = Hello
+res0: String = Hello
+
+scala> val hello: String = "Hello";
+hello: String = Hello
+
+scala> val hello2: String = "Hello"
+hello2: String = Hello
+
+scala> val hello3 = "Hello"
+hello3: String = Hello
+
 
 ```
