@@ -21,5 +21,9 @@ hello2: String = Hello
 scala> val hello3 = "Hello"
 hello3: String = Hello
 
+scala> hello = "Hello World!"
+<console>:12: error: reassignment to val
+       hello = "Hello World!"
+             ^
 
 ```
