@@ -9,4 +9,7 @@ Welcome to the markdown wiki!
   }
 
 
+scala> "Hello"
+res0: java.lang.String = Hello
+
 ```
