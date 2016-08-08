@@ -28,7 +28,7 @@ scala> hello = "Hello World!"
 
 
 Functionn[T1, .., T,n, U]{
-Def appy(x1: T1, .., xn: Tn): U
+    Def appy(x1: T1, .., xn: Tn): U
 }
 
 
